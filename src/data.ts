@@ -1,0 +1,80 @@
+// ALL content lives here — pulled from the résumé.
+export const DATA = {
+  first: 'Veera',
+  full: 'Veerakkumar M',
+  word: 'VEERA', // giant cover word (first name, short form so it fits the cover)
+  role: ['FULL-STACK', 'DEVELOPER.'],
+  greeting: "Hi, I'm",
+  tagline:
+    'Nine years turning requirements into fast React and Node products — schema to AWS release. {{25+ projects shipped}}, 40% faster pages, and a team of three led with clean code.',
+  manifesto:
+    'I build {{fast}}, {{scalable}} products end to end — {{React}} up front, {{Node}} behind, {{AWS}} under. Nine years, 25+ projects, and always a codebase left {{cleaner}} than I found it.',
+  stats: [
+    { label: 'Projects shipped', value: 25, digits: 2, suffix: '+' },
+    { label: 'Concurrent users served', value: 5000, digits: 4, suffix: '+' },
+    { label: 'Faster page loads', value: 40, digits: 2, suffix: '%' },
+  ],
+  projects: [
+    {
+      n: '01',
+      cat: 'AI · Analytics',
+      name: 'Governance Intelligence',
+      desc: 'District maps, AI-written summaries and live KPI dashboards.',
+      chips: ['React.js', 'Node.js', 'PostgreSQL', 'AI APIs'],
+      link: 'https://github.com/webdevelopmentitw-Veeravikas',
+      linkLabel: 'View on GitHub ↗',
+      visual: 'chat',
+    },
+    {
+      n: '02',
+      cat: 'Data · Visualisation',
+      name: 'TNSTATS',
+      desc: 'Public analytics platform rendering 10,000+ points per chart.',
+      chips: ['React.js', 'PHP', 'MySQL', 'ECharts'],
+      link: 'https://tnstats.com',
+      linkLabel: 'Visit tnstats.com ↗',
+      visual: 'heat',
+    },
+    {
+      n: '03',
+      cat: 'Product · Dashboard',
+      name: 'Team & Task Analytics',
+      desc: 'Sprint velocity, workload and a drag-and-drop kanban board.',
+      chips: ['Redux Toolkit', 'Context API', 'Tailwind', 'RTL'],
+      link: 'https://github.com/webdevelopmentitw-Veeravikas',
+      linkLabel: 'View on GitHub ↗',
+      visual: 'gauge',
+    },
+  ],
+  journeyYears: [2017, 2024],
+  journey: [
+    { year: '2024', title: 'Senior Full-Stack Developer', org: 'Populus Empowerment Network' },
+    { year: '2020', title: 'Full-Stack Developer', org: 'Zth Orbit Pvt Ltd' },
+    { year: '2018', title: 'Backend Developer', org: 'Pixls and Codes Pvt Ltd' },
+  ],
+  skills: [
+    'React.js', 'Next.js', 'Node.js', 'JavaScript', 'Redux Toolkit', 'PHP', 'MySQL', 'PostgreSQL',
+    'AWS', 'Docker', 'REST APIs', 'Tailwind', 'Git', 'CI/CD', 'Copilot', 'Rails',
+  ],
+  counters: [
+    { n: 25, suffix: '+', label: 'Projects shipped' },
+    { n: 20, suffix: '+', label: 'REST endpoints' },
+    { n: 5000, suffix: '+', label: 'Concurrent users' },
+    { n: 10, suffix: 'K+', label: 'Points per chart' },
+  ],
+  credentials: [
+    { t: 'B.Tech · IT', s: 'Anna University' },
+    { t: 'Senior Full-Stack', s: 'Populus Network' },
+    { t: 'Full-Stack Dev', s: 'Zth Orbit' },
+    { t: 'Backend Dev', s: 'Pixls and Codes' },
+    { t: '40% Faster Loads', s: 'React hooks migration' },
+    { t: '5,000+ Users', s: 'MySQL optimisation' },
+    { t: '3× Faster Insights', s: 'AI analytics platform' },
+    { t: 'Lighthouse +20', s: 'Performance work' },
+  ],
+  email: 'veeravikas25@gmail.com',
+  github: 'https://github.com/webdevelopmentitw-Veeravikas',
+  linkedin: 'https://linkedin.com/in/veerakkumar-m-979b5bb7',
+  resume: './resume.pdf',
+  location: 'Chennai, India',
+}
